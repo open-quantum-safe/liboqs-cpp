@@ -24,8 +24,9 @@ See in particular limitations on intended use.
 
 ## Release notes
 
-This draft release targets liboqs 0.17.0. The release date and GitHub release
-link will be added when liboqs-cpp is tagged.
+This draft release targets liboqs 0.17.0. The release date is pending. Its
+planned GitHub release page is
+https://github.com/open-quantum-safe/liboqs-cpp/releases/tag/0.17.0.
 
 ---
 
