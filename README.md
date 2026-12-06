@@ -269,7 +269,7 @@ traditional public key algorithms (like RSA or elliptic curves) so that the
 solution is at least no less secure than existing traditional cryptography.
 
 Just like liboqs, liboqs-cpp is provided "as is", without warranty of any kind.
-See [LICENSE](https://github.com/open-quantum-safe/liboqs-cpp/blob/main/LICENSE)
+See [LICENSE.txt](LICENSE.txt)
 for the full disclaimer.
 
 ---
@@ -277,7 +277,7 @@ for the full disclaimer.
 ## License
 
 liboqs-cpp is licensed under the MIT License;
-see [LICENSE](https://github.com/open-quantum-safe/liboqs-cpp/blob/main/LICENSE)
+see [LICENSE.txt](LICENSE.txt)
 for details.
 
 ---

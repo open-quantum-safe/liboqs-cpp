@@ -1,4 +1,10 @@
-# Pre-release
+# Version 0.17.0 - release date pending
+
+- Updated the liboqs-cpp version to 0.17.0 to match liboqs 0.17.0
+- Updated the standalone KEM example to use ML-KEM instead of Kyber
+- Fixed the unit tests to report exceptions from worker threads instead of
+  terminating the process, see
+  https://github.com/open-quantum-safe/liboqs-cpp/pull/28
 
 - Added a utility function for de-structuring version strings in `<common.hpp>`
   - `std::tuple<std::string, std::string, std::string>
@@ -19,6 +25,7 @@ oqs::version(const std::string& version)` - Returns a tuple containing the
     mechanism object (`OQS_KEM_new()` or `OQS_SIG_new()` returns `NULL`)
   - The private data layout of both classes changed, so rebuild all code that
     includes `<oqs_cpp.hpp>`
+- Added `CODE_OF_CONDUCT.md` and renamed `LICENSE` to `LICENSE.txt`
 
 # Version 0.12.0 - January 15, 2025
 
