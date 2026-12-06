@@ -1,4 +1,4 @@
-# liboqs-cpp version 0.12.0
+# liboqs-cpp version 0.17.0 (draft)
 
 ---
 
@@ -24,13 +24,15 @@ See in particular limitations on intended use.
 
 ## Release notes
 
-This release of liboqs-cpp was released on January 15, 2025. Its release page
-on GitHub is
-https://github.com/open-quantum-safe/liboqs-cpp/releases/tag/0.12.0.
+This draft release targets liboqs 0.17.0. The release date and GitHub release
+link will be added when liboqs-cpp is tagged.
 
 ---
 
 ## What's New
 
-This is the 15th release of liboqs-cpp. For a list of changes see
+For a list of changes since liboqs-cpp 0.12.0, see
 [CHANGES.md](https://github.com/open-quantum-safe/liboqs-cpp/blob/main/CHANGES.md).
+
+The private data layout of `oqs::KeyEncapsulation` and `oqs::Signature` changed
+in this release. Rebuild applications that include `<oqs_cpp.hpp>`.
